@@ -1,0 +1,28 @@
+const dishes = [
+  { id:'dish001', name:'麻辣烫', category:'小吃', priceMin:15, priceMax:30, tasteTags:['辣','重口','热乎'], sceneTags:['一人食','夜宵','随便吃点'], typeTags:['粉类','小吃'], emoji:'🍲', reason:'选择多，想吃什么都能往里加，适合不知道吃什么的时候。', createdBy:'system' },
+  { id:'dish002', name:'黄焖鸡米饭', category:'米饭', priceMin:18, priceMax:28, tasteTags:['咸香','热乎','下饭'], sceneTags:['一人食','午餐','晚餐'], typeTags:['米饭'], emoji:'🍛', reason:'有肉有菜又下饭，适合想吃饱的一餐。', createdBy:'system' },
+  { id:'dish003', name:'兰州拉面', category:'面食', priceMin:12, priceMax:25, tasteTags:['清淡','热乎'], sceneTags:['一人食','赶时间','午餐'], typeTags:['面食'], emoji:'🍜', reason:'出餐快、价格稳，适合不知道吃什么又赶时间的时候。', createdBy:'system' },
+  { id:'dish004', name:'螺蛳粉', category:'粉类', priceMin:15, priceMax:28, tasteTags:['辣','酸','重口'], sceneTags:['一人食','夜宵'], typeTags:['粉类'], emoji:'🍜', reason:'酸辣开胃，适合想吃点有冲击力的时候。', createdBy:'system' },
+  { id:'dish005', name:'轻食沙拉', category:'轻食', priceMin:20, priceMax:40, tasteTags:['清淡'], sceneTags:['减脂','午餐'], typeTags:['轻食'], emoji:'🥗', reason:'清爽低负担，适合想控制饮食的时候。', createdBy:'system' },
+  { id:'dish006', name:'炸鸡汉堡', category:'快餐', priceMin:20, priceMax:45, tasteTags:['香脆','重口'], sceneTags:['一人食','和朋友','夜宵'], typeTags:['小吃','快餐'], emoji:'🍔', reason:'快乐直接拉满，适合奖励自己的一餐。', createdBy:'system' },
+  { id:'dish007', name:'火锅', category:'聚餐', priceMin:60, priceMax:150, tasteTags:['辣','热乎','重口'], sceneTags:['和朋友','聚餐','晚餐'], typeTags:['聚餐'], emoji:'🍲', reason:'适合多人一起吃，热闹又有氛围。', createdBy:'system' },
+  { id:'dish008', name:'煎饼果子', category:'小吃', priceMin:8, priceMax:15, tasteTags:['咸香'], sceneTags:['早餐','赶时间'], typeTags:['小吃'], emoji:'🌯', reason:'便宜、方便、出餐快，适合早上赶时间。', createdBy:'system' },
+  { id:'dish009', name:'盖浇饭', category:'米饭', priceMin:15, priceMax:28, tasteTags:['下饭','咸香'], sceneTags:['一人食','午餐','晚餐'], typeTags:['米饭'], emoji:'🍚', reason:'选择多、出餐快，是工作日午餐的稳妥选择。', createdBy:'system' },
+  { id:'dish010', name:'卤肉饭', category:'米饭', priceMin:18, priceMax:32, tasteTags:['咸香','下饭'], sceneTags:['一人食','午餐','晚餐'], typeTags:['米饭'], emoji:'🍛', reason:'肉香浓郁，拌饭很满足，适合想吃点扎实的时候。', createdBy:'system' },
+  { id:'dish011', name:'重庆小面', category:'面食', priceMin:10, priceMax:22, tasteTags:['辣','重口','热乎'], sceneTags:['一人食','早餐','午餐'], typeTags:['面食'], emoji:'🍜', reason:'麻辣开胃，价格友好，适合想快速吃一碗面的时候。', createdBy:'system' },
+  { id:'dish012', name:'牛肉面', category:'面食', priceMin:18, priceMax:35, tasteTags:['咸香','热乎'], sceneTags:['一人食','午餐','晚餐'], typeTags:['面食'], emoji:'🍜', reason:'汤热面香，吃完很有满足感。', createdBy:'system' },
+  { id:'dish013', name:'酸辣粉', category:'粉类', priceMin:10, priceMax:20, tasteTags:['酸','辣','重口'], sceneTags:['一人食','夜宵','随便吃点'], typeTags:['粉类','小吃'], emoji:'🍜', reason:'酸辣过瘾，适合嘴巴没味道的时候。', createdBy:'system' },
+  { id:'dish014', name:'砂锅米线', category:'粉类', priceMin:15, priceMax:30, tasteTags:['热乎','清淡'], sceneTags:['一人食','午餐','晚餐'], typeTags:['粉类'], emoji:'🍲', reason:'热乎、有汤、有菜，适合天气冷或者想吃清爽一点的时候。', createdBy:'system' },
+  { id:'dish015', name:'冒菜', category:'小吃', priceMin:20, priceMax:45, tasteTags:['辣','热乎','重口'], sceneTags:['一人食','和朋友','晚餐'], typeTags:['小吃'], emoji:'🥘', reason:'像一个人的小火锅，想吃辣的时候很合适。', createdBy:'system' },
+  { id:'dish016', name:'沙县小吃', category:'快餐', priceMin:10, priceMax:25, tasteTags:['清淡','咸香'], sceneTags:['一人食','赶时间','午餐'], typeTags:['快餐','小吃'], emoji:'🍱', reason:'选择多、价格稳，适合不知道吃什么的保底选项。', createdBy:'system' },
+  { id:'dish017', name:'烤肉', category:'聚餐', priceMin:70, priceMax:160, tasteTags:['咸香','重口'], sceneTags:['和朋友','聚餐','晚餐'], typeTags:['聚餐'], emoji:'🥩', reason:'适合朋友聚餐，边烤边聊很有氛围。', createdBy:'system' },
+  { id:'dish018', name:'烧烤', category:'聚餐', priceMin:40, priceMax:100, tasteTags:['辣','咸香','重口'], sceneTags:['和朋友','夜宵','聚餐'], typeTags:['聚餐','小吃'], emoji:'🍢', reason:'夜宵氛围组，适合放松和聊天。', createdBy:'system' },
+  { id:'dish019', name:'寿司', category:'轻食', priceMin:25, priceMax:60, tasteTags:['清淡'], sceneTags:['一人食','和朋友','午餐'], typeTags:['轻食'], emoji:'🍣', reason:'清爽不油腻，适合想吃点精致简单的时候。', createdBy:'system' },
+  { id:'dish020', name:'奶茶', category:'饮品', priceMin:10, priceMax:25, tasteTags:['甜'], sceneTags:['下午茶','和朋友','随便吃点'], typeTags:['饮品'], emoji:'🥤', reason:'虽然不是正餐，但能提供一点快乐。', createdBy:'system' },
+  { id:'dish021', name:'粥', category:'轻食', priceMin:8, priceMax:20, tasteTags:['清淡','热乎'], sceneTags:['早餐','一人食','减脂'], typeTags:['轻食'], emoji:'🥣', reason:'暖胃、清淡，适合不想吃太油的时候。', createdBy:'system' },
+  { id:'dish022', name:'披萨', category:'快餐', priceMin:35, priceMax:90, tasteTags:['咸香'], sceneTags:['和朋友','聚餐','晚餐'], typeTags:['快餐'], emoji:'🍕', reason:'适合分享，适合不想吃米饭面条的时候。', createdBy:'system' },
+  { id:'dish023', name:'肉夹馍', category:'小吃', priceMin:8, priceMax:18, tasteTags:['咸香','下饭'], sceneTags:['早餐','赶时间','一人食'], typeTags:['小吃'], emoji:'🥙', reason:'方便顶饱，适合赶时间随手吃一个。', createdBy:'system' },
+  { id:'dish024', name:'咖喱饭', category:'米饭', priceMin:20, priceMax:38, tasteTags:['咸香','下饭'], sceneTags:['一人食','午餐','晚餐'], typeTags:['米饭'], emoji:'🍛', reason:'浓郁下饭，适合想换换口味的时候。', createdBy:'system' },
+  { id:'dish025', name:'三明治', category:'轻食', priceMin:12, priceMax:28, tasteTags:['清淡'], sceneTags:['早餐','赶时间','减脂'], typeTags:['轻食'], emoji:'🥪', reason:'方便、轻负担，适合早餐或赶时间。', createdBy:'system' }
+];
+module.exports = { dishes };

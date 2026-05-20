@@ -1,0 +1,8 @@
+page {
+  background: #FFF8F0;
+  color: #2B2B2B;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+button { padding: 0; margin: 0; border: none; }
+button::after { border: none; }
+input, textarea { font-family: inherit; }

@@ -1,0 +1,16 @@
+<view class="page">
+  <view class="header"><view class="title">今天吃什么？</view><view class="subtitle">别纠结了，让我帮你决定。</view></view>
+  <view class="filters">
+    <picker mode="selector" range="{{budgetOptions}}" bindchange="onBudgetChange"><view class="filter-item">预算：{{filters.budget}}</view></picker>
+    <picker mode="selector" range="{{tasteOptions}}" bindchange="onTasteChange"><view class="filter-item">口味：{{filters.taste}}</view></picker>
+    <picker mode="selector" range="{{sceneOptions}}" bindchange="onSceneChange"><view class="filter-item">场景：{{filters.scene}}</view></picker>
+    <picker mode="selector" range="{{typeOptions}}" bindchange="onTypeChange"><view class="filter-item">类型：{{filters.type}}</view></picker>
+  </view>
+  <view class="hero"><view class="emoji">🍜</view><button class="main-btn" bindtap="handleRecommend">帮我决定</button><view wx:if="{{loadingText}}" class="loading-text">{{loadingText}}</view></view>
+  <view wx:if="{{currentDish}}" class="dish-card">
+    <view class="card-label">今日推荐</view>
+    <view bindtap="goDetail"><view class="dish-emoji">{{currentDish.emoji}}</view><view class="dish-name">{{currentDish.name}}</view><view class="dish-reason">{{currentDish.reason}}</view><view class="price">¥{{currentDish.priceMin}}-{{currentDish.priceMax}}</view><view class="tags"><view class="tag" wx:for="{{currentDish.tasteTags}}" wx:key="*this">{{item}}</view></view></view>
+    <view class="actions"><button class="action-btn" bindtap="handleRecommend">换一个</button><button class="action-btn" bindtap="handleFavorite">收藏</button><button class="action-btn danger" bindtap="handleDislike">不想吃</button><button class="action-btn primary" bindtap="handleEatThis">就吃这个</button></view>
+  </view>
+  <view wx:else class="empty-card"><view class="empty-title">还没有推荐结果</view><view class="empty-text">点一下按钮，让我帮你决定今天吃什么。</view></view>
+</view>
